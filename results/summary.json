@@ -1,0 +1,14 @@
+{
+  "raw_reviews": 1042226,
+  "clean_english_reviews": 944033,
+  "bench_sample": 100000,
+  "full_scoring_seconds": 12.5,
+  "full_scoring_workers": 8,
+  "reviews_matched_to_listing": 944033,
+  "neighbourhoods_reported": 30,
+  "overall_mean_sentiment": 0.8364,
+  "overall_pct_positive": 97.69,
+  "overall_pct_negative": 1.29,
+  "date_min": "2010-08-04",
+  "date_max": "2026-09-18"
+}
