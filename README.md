@@ -72,7 +72,7 @@ make run     # run the pipeline; writes figures/ and results/
 - **Neighbourhood = listing's current council area.** Older reviews are attributed to wherever the listing is today, and listings that were removed are not in the data.
 - **No confidence intervals.** Differences of 0.01 between small areas may be noise.
 
-## How I'd apply this for a client
+## Overlapping Application for other businesses
 
 The same pipeline works for any business that collects free-text feedback: product reviews, support tickets, post-visit surveys or Google reviews for a chain of venues. Swap the loader for the client's export, keep the cleaning, scoring and aggregation steps, and group by store, product line, region or month instead of council area. For a production version I would compare VADER against a transformer model on a hand-labelled sample, add topic extraction to explain *why* sentiment is low in a given group, and deliver the results as a dashboard that refreshes on a schedule.
 
